@@ -2,6 +2,7 @@
 
 I'm Henry, and I love creating logical systems that can help us (somewhat imperfectly) model and display phenomena. Some of my recent projects include:
 
+- `\alias-mass`: I got a bit fed up with scheduling observing nights using heuristics and then getting aliases, so I designed and validated a method to evaluate cadences cheaply and analytically on a population prior, validated on asteroids.
 - `\lcdb-observing-strategy`: I wasn't sure how many observing nights to ask for, so... I did a statistical analysis!
 - `\andoverecon`: I created a website for the economics club I lead. Learn more about what we do at [andoverecon.org](https://andoverecon.org)
 - `\asteroid-observer`: I had some gaps in my data, so I designed a tool that helps you fill in the gaps in your time-series data, specifically designed for asteroid observing.
